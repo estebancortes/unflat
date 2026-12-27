@@ -61,4 +61,6 @@ Try the check yourself:
 python3 unflat/skills/unflat/scripts/check_plan.py example/desk-as-printed.json
 ```
 
+Free to use, change and share under the [MIT License](LICENSE).
+
 Made by CORTÉSLabs ([@cortes.labs](https://www.instagram.com/cortes.labs/))
