@@ -4,7 +4,7 @@
 
 Send Claude photos of the manual. It finds the mistakes and makes a 3D replay you can follow one part at a time.
 
-![A vanity desk going together, one numbered board at a time](media/build.gif)
+![Every part of a vanity desk laid flat, then coming together](media/build.gif)
 
 This is the desk we built with it. The manual had seven misprints. [Read the full story](BREAKDOWN.md).
 
@@ -25,7 +25,12 @@ This is the desk we built with it. The manual had seven misprints. [Read the ful
 1. [Download unflat.zip](https://github.com/estebancortes/unflat/raw/main/unflat.zip)
 2. In the Claude app, open **Plugins** in the sidebar, click **Add**, then **Upload plugin**, and pick the zip. If your sidebar says **Customize** instead, go to **Customize > Skills**, click **+**, then **Create skill** and **Upload a skill**.
 
-**In Claude Code:** open the zip and move the `unflat` folder into `~/.claude/skills/`.
+**In Claude Code,** run these two commands:
+
+```
+/plugin marketplace add estebancortes/unflat
+/plugin install unflat@corteslabs
+```
 
 ## Use it
 
@@ -45,15 +50,15 @@ Take a photo of every page of the manual, including the parts list. Send them al
 
 | | |
 |---|---|
-| [`unflat/`](unflat) | The skill |
-| [`unflat.zip`](unflat.zip) | The same skill, ready to upload |
+| [`unflat/`](unflat) | The plugin, with the skill inside |
+| [`unflat.zip`](unflat.zip) | The skill, ready to upload to the Claude app |
 | [`BREAKDOWN.md`](BREAKDOWN.md) | What we found, what went wrong and how it got better |
 | [`example/`](example) | Our desk's manual as printed, mistakes included, to try the counting check on |
 
 Try the check yourself:
 
 ```bash
-python3 unflat/scripts/check_plan.py example/desk-as-printed.json
+python3 unflat/skills/unflat/scripts/check_plan.py example/desk-as-printed.json
 ```
 
 Made by CORTÉSLabs ([@cortes.labs](https://www.instagram.com/cortes.labs/))
