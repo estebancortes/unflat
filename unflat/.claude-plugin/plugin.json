@@ -1,0 +1,10 @@
+{
+  "name": "unflat",
+  "displayName": "Unflat",
+  "version": "1.0.0",
+  "description": "Build flat-pack furniture with a confusing manual. Finds the misprints and makes a 3D replay you can follow one part at a time.",
+  "author": { "name": "CORTÉSLabs", "url": "https://corteslabs.xyz" },
+  "homepage": "https://github.com/estebancortes/unflat",
+  "repository": "https://github.com/estebancortes/unflat",
+  "keywords": ["furniture", "assembly", "manual", "flat-pack", "3d"]
+}
