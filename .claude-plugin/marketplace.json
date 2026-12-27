@@ -1,0 +1,12 @@
+{
+  "name": "corteslabs",
+  "owner": { "name": "CORTÉSLabs", "url": "https://corteslabs.xyz" },
+  "description": "Claude plugins made by CORTÉSLabs.",
+  "plugins": [
+    {
+      "name": "unflat",
+      "source": "./unflat",
+      "description": "Build flat-pack furniture with a confusing manual. Finds the misprints and makes a 3D replay you can follow one part at a time."
+    }
+  ]
+}
