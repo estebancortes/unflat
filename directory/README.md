@@ -14,10 +14,22 @@ Take a photo of every page of the manual, including the parts list. Send them al
 
 > Help me build this. Find any mistakes in the manual and make me a 3D replay.
 
-While you build, send a photo when something looks different from the screen.
+While you build, send a photo when something looks different from the screen. You can also ask:
+
+> This board has a long slot that isn't in the drawing. Is it a mistake in the manual?
+
+> Which of these two screws goes in step 9?
+
+> Here's my build so far. Is anything on the wrong side?
 
 ## Good to know
 - The 3D replay uses Claude's 3D Builds. If yours doesn't have it, Claude will tell you and give you written steps with simple drawings.
 - Claude can misread a drawing.
 - Board sizes in the 3D model are estimates. Don't measure or drill from them.
 - It can't tell you if the furniture is safe. Fix anything tall, or with drawers, to the wall.
+
+## Help
+Something wrong or confusing? [Open an issue on GitHub](https://github.com/estebancortes/unflat/issues).
+
+## Privacy
+Unflat has no server and collects nothing. [Read the privacy note](https://github.com/estebancortes/unflat/blob/main/directory/PRIVACY.md).
