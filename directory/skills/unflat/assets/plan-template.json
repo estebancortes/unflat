@@ -1,0 +1,14 @@
+{
+ "name": "What you are building",
+ "boards": {"1": 1, "2": 2},
+ "hardware": {
+  "A": {"supplied": 4, "name": "what it looks like"},
+  "B": {"supplied": 4, "name": "what it looks like"},
+  "C": {"supplied": 6, "name": "what it looks like", "size": "4x30"}
+ },
+ "pairs": [],
+ "steps": [
+  {"step": 1, "boards": {"1": 1}, "hardware": {"A": 4}},
+  {"step": 2, "boards": {"2": 2}, "hardware": {"B": 4, "C": 4}, "onto": ["1"], "note": "Which way each board faces, what gets closed in, what is unclear"}
+ ]
+}
