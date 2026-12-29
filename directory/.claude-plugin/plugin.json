@@ -1,7 +1,7 @@
 {
   "name": "unflat",
   "displayName": "Unflat",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "license": "MIT",
   "description": "Build flat-pack furniture from photos of the manual. See each step in 3D and check for misprints.",
   "author": {
