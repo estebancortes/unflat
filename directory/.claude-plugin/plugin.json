@@ -1,9 +1,9 @@
 {
   "name": "unflat",
   "displayName": "Unflat",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "license": "MIT",
-  "description": "Build flat-pack furniture with a confusing manual. Finds the misprints and makes a 3D replay you can follow one part at a time.",
+  "description": "Build flat-pack furniture from photos of the manual. See each step in 3D and check for misprints.",
   "author": {
     "name": "David Cortes",
     "url": "https://corteslabs.xyz"
