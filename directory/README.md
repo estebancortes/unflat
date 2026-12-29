@@ -1,6 +1,6 @@
 # Unflat
 
-Unflat is a Claude plugin that helps you build flat-pack furniture. Send Claude photos of the manual. It looks for misprints and shows you the build in 3D, one part at a time. Made by CORTÉSLabs (@cortes.labs).
+Unflat helps you build flat-pack furniture with Claude. Send photos of the manual. Claude looks for misprints and shows you the build in 3D, one part at a time. Made by CORTÉSLabs.
 
 ## The story
 
@@ -42,6 +42,7 @@ While you build, send a photo when something looks different from the 3D view. Y
 - Claude can't tell you if the furniture is safe. Attach anything tall, or with drawers, to the wall.
 
 ## Help
-Something wrong or confusing? [Tell us on GitHub](https://github.com/estebancortes/unflat/issues). You need a free GitHub account, and anyone can read what you post.
+Something wrong or confusing? Tell us on Unflat's GitHub page. You need a free GitHub account, and anyone can read what you post.
 
-[Privacy](https://github.com/estebancortes/unflat/blob/main/directory/PRIVACY.md)
+## Privacy
+We don't collect or store your photos or messages. Anthropic's privacy policy covers how Claude handles them.
